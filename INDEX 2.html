@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marriage Biodata Form</title>
+    </head>
+<body>
+<h2>Marriage Biodata Form</h2>
+<form>
+    <fieldset>
+                <h3>Photo</h3>
+                <label for="photo">Upload Your Photo:</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+                <br><br>
+
+                <h3>Personal Information</h3>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                <br>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+
+                <label for="height">Height:</label>
+                <input type="text" id="height" name="height" placeholder="in cm">
+                <br>
+
+                <label for="religion">Religion:</label>
+                <input type="text" id="religion" name="religion">
+                <br><br>
+                 <h3>Education & Career</h3>
+                <label for="education">Highest Education:</label>
+                <input type="text" id="education" name="education">
+                <br>
+
+                <label for="occupation">Occupation:</label>
+                <input type="text" id="occupation" name="occupation">
+                <br>
+
+                <label for="income">Annual Income:</label>
+                <input type="text" id="income" name="income">
+                <br><br>
+                <h3>Contact Information</h3>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <br>
+
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" rows="3"></textarea>
+                <br><br>
+                <h3>Family Details</h3>
+                <label for="father">Father's Name:</label>
+                <input type="text" id="father" name="father">
+                <br>
+
+                <label for="mother">Mother's Name:</label>
+                <input type="text" id="mother" name="mother">
+                <br><br>
+           
+
+            <button type="submit" class="submit-btn">Submit Biodata</button>
+        </form>
+        </fieldset>
+  
+</body>
+</html>
